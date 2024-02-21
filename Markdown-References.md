@@ -88,7 +88,7 @@ You can create horizontal rules using three or more hyphens (`-`), asterisks (`*
 ___
 ```
 
-#### Tables
+### Tables
 Markdown allows you to create tables using pipes (|) to separate columns and hyphens (-) for the header row.
 
 ```
