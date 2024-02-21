@@ -1,1 +1,1 @@
-[Markdown Reference Page](./wiki/markdown.md)
+[Markdown Reference Page](./markdown.md)
