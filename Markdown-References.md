@@ -53,7 +53,7 @@ To insert images, use an exclamation mark (!) followed by square brackets ([]) f
 ![Alt text](https://example.com/image.jpg "Optional title")
 ```
 
-#### Blockquotes
+### Blockquotes
 Make a blockquote using the greater-than sign (>).
 
 
@@ -61,18 +61,18 @@ Make a blockquote using the greater-than sign (>).
 > This is a blockquote.
 ```
 
-#### Code Blocks
+### Code Blocks
 ```
 Code blocks are enclosed in triple backticks (```) and optionally followed by the language identifier for syntax highlighting.
 ```
 
-#### Javascript
+### Javascript
 ```
 const greeting = "Hello, world!";
 console.log(greeting);
 ```
 
-#### Python
+### Python
 ```
 def greet(name):
     return f"Hello, {name}!"
@@ -82,10 +82,11 @@ print(greet("world"))
 ### Horizontal Rules
 
 You can create horizontal rules using three or more hyphens (`-`), asterisks (`*`), or underscores (`_`).
+```
 ---
 ***
 ___
-
+```
 
 #### Tables
 Markdown allows you to create tables using pipes (|) to separate columns and hyphens (-) for the header row.
